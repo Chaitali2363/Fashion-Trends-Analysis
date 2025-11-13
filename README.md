@@ -32,3 +32,7 @@ Gender-based sales and style preference analysis
 Tooltips and drill-through features for deeper insights
 
 Interactive KPIs and trend comparison charts
+
+<img width="970" height="540" alt="Screenshot (50)" src="https://github.com/user-attachments/assets/96df2798-06ec-41af-99a8-9d8b17d6355e" />
+
+
